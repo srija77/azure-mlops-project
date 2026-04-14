@@ -1,0 +1,15 @@
+name: gmr-training-env
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - mlflow==2.22.0
+      - xgboost==3.0.2
+      - scikit-learn==1.6.1
+      - numpy==2.2.6
+      - pandas==2.2.3
+      - pyarrow==19.0.1
+      - azureml-mlflow==1.60.0

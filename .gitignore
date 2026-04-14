@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.env
+.venv/
+venv/
+.DS_Store
+*.db
+mlflow/
+mlruns/
+.ipynb_checkpoints/
+
+# Data files (upload to Fabric Lakehouse manually)
+data/raw/
+data/prepared/

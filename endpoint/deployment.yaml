@@ -1,0 +1,12 @@
+$schema: https://azuremlschemas.azureedge.net/latest/managedOnlineDeployment.schema.json
+name: xgboost-v2
+endpoint_name: gmr-endpoint
+model: azureml:xgboost-gmr@latest
+code_configuration:
+  code: ../endpoint
+  scoring_script: score.py
+environment:
+  conda_file: environment.yaml
+  image: mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:latest
+instance_type: Standard_DS1_v2
+instance_count: 1
